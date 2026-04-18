@@ -1,0 +1,24 @@
+{
+  "source": "dati/elvis - PR di coach Simone - Vale la pena leggerlo_.pdf",
+  "focus": [
+    "persuasione nel coaching",
+    "differenza tra coaching puro e influenza consapevole",
+    "preparazione all'esame federale come contesto distinto dalla sessione"
+  ],
+  "ignore": [
+    "libri da leggere",
+    "elementi secondari non collegati al tema centrale"
+  ],
+  "must_cover": [
+    "processo vs risultato (coaching puro vs influenza consapevole)",
+    "intuizione -> domande neutre per esplorazione neutra (il cliente può e dovrebbe anche dire di no)",
+    "la terapia come narrazione o la narrazione come terapia? (storytelling vs terapia narrativa)",
+    "la narrazione come restituzione neutra che fa emergere la consapevolezza e non permette di rimanere lo stesso",
+    "narrazione intenzionale",
+    "la sessione più bella è quella che non sai dove vai (così vai dove va il cliente)",
+    "interesse genuino, unicità/originalità, rispetto a i soliti temi",
+    "quando vuoi che succeda qualcosa",
+    "esame federale: come aiuta (scale vs assolo), perché è diverso da una sessione"
+  ],
+  "max_child_pages": 4
+}
